@@ -4,7 +4,7 @@ __pycache__/
 dist/
 build/
 *.egg-info/
-.env
+.env*
 .mcp.json
 
 # Agent-proposed doc edits: reviewed and applied with scripts/apply_proposal.py

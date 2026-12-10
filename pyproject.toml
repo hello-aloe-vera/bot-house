@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "A server for providing my agents with orchestration workflows and mcp tooling"
 readme = "README.md"
 authors = [
-    { name = "hello-aloe-vera", email = "a2misic@uwaterloo.ca" }
+    { name = "hello-aloe-vera", email = "181384299+hello-aloe-vera@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
 dependencies = [
