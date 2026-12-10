@@ -1,7 +1,7 @@
 [project]
-name = "mcp-servers"
+name = "bot-house"
 version = "0.1.0"
-description = "Add your description here"
+description = "A server for providing my agents with orchestration workflows and mcp tooling"
 readme = "README.md"
 authors = [
     { name = "hello-aloe-vera", email = "a2misic@uwaterloo.ca" }
@@ -9,10 +9,12 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "mcp[cli]>=2.3.0",
+    "pyyaml>=6.0.4",
+    "uvicorn>=0.56.0",
 ]
 
 [project.scripts]
-mcp-servers = "mcp_servers:main"
+bot-house = "bot_house:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]

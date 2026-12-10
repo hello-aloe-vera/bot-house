@@ -6,3 +6,6 @@ build/
 *.egg-info/
 .env
 .mcp.json
+
+# Agent-proposed doc edits: reviewed and applied with scripts/apply_proposal.py
+orchestration/_proposals/

@@ -94,4 +94,11 @@ async def get_forecast(latitude: float, longitude: float) -> str:
     return "\n---\n".join(forecasts)
 
 if __name__ == "__main__":
-    mcp.run(transport="stdio")
+    import os
+
+    # Serve over Streamable HTTP at http://<host>:<port>/mcp
+    mcp.run(
+        transport="streamable-http",
+        host=os.environ.get("MCP_HOST", "127.0.0.1"),
+        port=int(os.environ.get("MCP_PORT", "8000")),
+    )
